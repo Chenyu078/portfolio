@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>张晨宇 · 观</title>
+<meta name="description" content="张晨宇的个人作品集。眼科与视网膜研究、出版与影像。项目可按分类筛选，悬停查看简述。"/>
+<meta name="theme-color" content="#f3efe6"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%231c1915%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%278%27 fill=%27none%27 stroke=%27%239c3b2e%27 stroke-width=%272%27/%3E%3Crect x=%278%27 y=%2715%27 width=%2716%27 height=%272%27 fill=%27%23f3efe6%27/%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,460;9..144,560;9..144,650&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--paper:#f3efe6;--deep:#e6dfd1;--card:#faf7f1;--ink:#1c1915;--muted:#6f675e;--line:#d6cfc2;--red:#9c3b2e;--red2:#7c2e24;--serif:"Fraunces","Noto Serif SC",ui-serif,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif)}
+a{color:inherit}button{cursor:pointer;font:inherit}::selection{background:var(--red);color:var(--paper)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+header{position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(12px)}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.seal{width:2rem;height:2rem;border-radius:999px;border:1px solid var(--red);display:grid;place-items:center}
+.seal i{display:block;width:.85rem;height:2px;background:var(--ink)}
+.brand em{font-style:normal;color:var(--muted);margin-left:.4rem}
+nav a{display:inline-flex;align-items:center;height:2.75rem;padding:0 .7rem;text-decoration:none;color:var(--muted)}
+nav a.on,nav a:hover{color:var(--red)}
+.hero{display:grid;gap:2.5rem;padding:3.5rem 0 4rem}
+.kicker{letter-spacing:.22em;text-transform:uppercase;color:var(--red);font-size:.85rem;margin:0}
+h1{font-size:clamp(3rem,8vw,5.5rem);line-height:.95;font-weight:500;margin:.6rem 0 0}
+.sub{margin:.5rem 0 0;color:var(--muted);font-size:1.15rem}
+.lede{margin:1.5rem 0 0;max-width:36rem;font-size:clamp(1.15rem,2vw,1.55rem);line-height:1.45}
+.facts{display:grid;gap:1rem;align-content:end;border-top:1px solid var(--line);padding-top:1.2rem}
+.facts dt{color:var(--muted)}.facts dd{margin:.2rem 0 0}
+section{scroll-margin-top:5rem}.block{padding:4rem 0;border-top:1px solid var(--line)}
+.label{color:var(--muted);margin:0}.h{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:500;margin:.4rem 0 0}
+.about{display:grid;gap:2rem}.plate{aspect-ratio:3/4;border:1px solid var(--line);background:var(--card)}
+.about p{line-height:1.7}.meta{list-style:none;margin:1.4rem 0 0;padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.meta li{display:flex;justify-content:space-between;padding:.75rem 0;border-top:1px solid var(--line)}.meta li:first-child{border-top:0}.meta span{color:var(--muted)}
+.work{background:var(--card)}.head{display:flex;flex-direction:column;gap:1rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.filters button{height:2.75rem;padding:0 1rem;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.filters button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.filters button:active{transform:scale(.96)}
+.count{color:var(--muted);font-size:.9rem}
+.grid{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:2rem}
+.frame{position:relative;aspect-ratio:4/3;border:1px solid var(--line);background:var(--paper);overflow:hidden}
+.note{position:absolute;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--ink) 92%,transparent);color:var(--paper);padding:.9rem 1rem;line-height:1.55;opacity:0;transform:translateY(8px);transition:.2s ease-out}
+.card:hover .note,.card:focus-within .note{opacity:1;transform:none}
+.footc{display:flex;justify-content:space-between;gap:1rem;margin-top:.8rem}
+.card h3{margin:.2rem 0 0;font-size:1.4rem;font-weight:500}.en,.side{margin:0;color:var(--muted);font-size:.88rem}.side{text-align:right}
+.ms{display:none;margin:.4rem 0 0;color:var(--muted);line-height:1.55}
+.skills{list-style:none;margin:1.4rem 0 0;padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.skills li{display:grid;gap:.3rem;padding:1.2rem 0;border-top:1px solid var(--line)}.skills li:first-child{border-top:0}
+.skills b{font-size:1.3rem;font-weight:500}.skills .n{color:var(--red)}.skills p{margin:0;color:var(--muted);line-height:1.6}
+.contact{background:var(--deep)}.cg{display:grid;gap:2rem}form{display:grid;gap:.8rem}label{display:grid;gap:.35rem}
+input,textarea{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:.7rem .8rem}input{height:3rem}textarea{min-height:8rem}
+.err{color:var(--red);font-size:.85rem;min-height:1em;margin:0}
+.send{height:3rem;padding:0 1.3rem;border:0;background:var(--red);color:var(--paper)}.send:hover{background:var(--red2)}.send:active{transform:scale(.96)}
+.hint{color:var(--muted);font-size:.88rem}.sent{border:1px solid var(--line);background:var(--paper);padding:1.3rem}
+footer{background:var(--ink);color:var(--paper)}.fg{display:grid;gap:1.6rem;padding:3rem 0}
+.quiet{color:color-mix(in srgb,var(--paper) 62%,transparent)}footer ul{list-style:none;margin:.4rem 0 0;padding:0}footer a{text-decoration:none}
+.legal{border-top:1px solid color-mix(in srgb,var(--paper) 16%,transparent);display:flex;justify-content:space-between;gap:.6rem;padding:1rem 0;color:color-mix(in srgb,var(--paper) 55%,transparent);font-size:.88rem}
+@media(min-width:760px){.hero{grid-template-columns:8fr 4fr}.facts{border:0;border-left:1px solid var(--line);padding:0 0 0 2rem}.about{grid-template-columns:5fr 6fr}.head{flex-direction:row;align-items:flex-end;justify-content:space-between}.grid{grid-template-columns:1fr 1fr}.skills li{grid-template-columns:3rem 1fr 1.4fr;align-items:baseline}.cg{grid-template-columns:5fr 7fr}.fg{grid-template-columns:1.4fr .7fr 1fr 1fr}}
+@media(hover:none){.note{display:none}.ms{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="#top"><span class="seal"><i></i></span><span>张晨宇<em>观</em></span></a><nav><a href="#about">简介</a><a href="#work">作品</a><a href="#skills">技能</a><a href="#contact">联络</a></nav></div></header>
+<main id="top">
+<section class="wrap hero"><div><p class="kicker">Atelier / Vol. 06</p><h1>张晨宇</h1><p class="sub">Chenyu Zhang · 眼科与视觉研究</p><p class="lede">把实验、图像和文献做成可以放在桌上讨论的东西。在视网膜研究、出版与影像之间工作。</p></div><dl class="facts"><div><dt>现居</dt><dd>洛杉矶</dd></div><div><dt>方向</dt><dd>视网膜 · 细胞 · 出版</dd></div><div><dt>在册作品</dt><dd>06</dd></div></dl></section>
+<section id="about" class="block"><div class="wrap about"><div><p class="label">01 — 简介</p><div class="plate"><svg viewBox="0 0 300 400" width="100%" height="100%"><rect width="300" height="400" fill="#faf7f1"/><rect x="36" y="48" width="150" height="200" fill="#e6dfd1"/><rect x="70" y="96" width="170" height="220" fill="#1c1915"/><circle cx="214" cy="92" r="28" fill="none" stroke="#9c3b2e" stroke-width="3"/><rect x="186" y="90" width="56" height="4" fill="#f3efe6"/></svg></div></div><div><h2 class="h">一张图如果不能被指着说话，就还没有完成。</h2><p>张晨宇关注眼科与视网膜方向的实验和图像。工作从细胞、眼底和文献开始，整理成可以比较、可以翻阅、可以在讨论里指出来的材料。</p><p>出版、封面和实验记录用同一套安静的版面：先把层级定清楚，再决定哪一页可以松开。</p><ul class="meta"><li><span>始于</span>研究记录与文献整理</li><li><span>常用</span>实验笔记、校样、图像处理</li><li><span>合作</span>实验室、期刊投稿、小组项目</li></ul></div></div></section>
+<section id="work" class="block work"><div class="wrap"><div class="head"><div><p class="label">02 — 作品</p><h2 class="h">选页</h2></div><div class="filters" id="filters"></div></div><p class="count" id="count"></p><ul class="grid" id="grid"></ul></div></section>
+<section id="skills" class="block"><div class="wrap"><p class="label">03 — 技能</p><h2 class="h">五种反复用到的能力</h2><ol class="skills"><li><span class="n">01</span><b>实验设计</b><p>把问题收成可以执行的步骤：细胞、对照、时间点和记录方式先对齐。</p></li><li><span class="n">02</span><b>图像与可视化</b><p>眼底、胶片和实验图收成可以比较的版面，而不是再多一张截图。</p></li><li><span class="n">03</span><b>学术写作</b><p>投稿信、亮点和共同作者标注收成一套可以核对的页面。</p></li><li><span class="n">04</span><b>出版流程</b><p>从校样到版式。知道哪一版必须停，哪一行还可以再改。</p></li><li><span class="n">05</span><b>资料检索</b><p>文献与方法学。先找得准，再决定要不要做。</p></li></ol></div></section>
+<section id="contact" class="block contact"><div class="wrap cg"><div><p class="label">04 — 联络</p><h2 class="h">写几句就好</h2><p>合作、投稿或实验上的事，留下称呼和内容。留言只在这页核对，不会存到服务器。把源码里的 MAIL 改成你的邮箱后，会用邮件应用送出。</p><p class="hint">当前收件：<span id="mail">未设置</span></p></div><form id="form"><label>称呼<input name="name" required></label><p class="err" data-for="name"></p><label>邮箱<input name="email" type="email" required></label><p class="err" data-for="email"></p><label>想说的事<textarea name="message" required></textarea></label><p class="err" data-for="message"></p><div><button class="send" type="submit">送出留言</button> <span class="hint">不会上传到服务器。</span></div></form></div></section>
+</main>
+<footer><div class="wrap fg"><div><h3>张晨宇 · 观</h3><p class="quiet">眼科与视觉研究。纸色、朱砂、墨。这是一版可以继续改的个人作品集。</p></div><div><p class="quiet">目录</p><ul><li><a href="#about">简介</a></li><li><a href="#work">作品</a></li><li><a href="#skills">技能</a></li><li><a href="#contact">联络</a></li></ul></div><div><p class="quiet">工作室</p><ul><li>洛杉矶</li><li><a href="https://github.com/Chenyu078/portfolio">GitHub</a></li></ul></div><div><p class="quiet">版本</p><ul><li>Vol. 06 · 2026</li><li>纸 #F3EFE6</li><li>朱砂 #9C3B2E</li><li>墨 #1C1915</li></ul></div></div><div class="wrap legal"><span>© 2026 张晨宇</span><a href="#top">回到页首</a></div></footer>
+<script>
+const MAIL="";
+const works=[{id:"atlas",t:"视网膜图谱",en:"Retinal Atlas",y:"2025",c:"研究",s:"把眼底血管收成一套可摊开比较的图谱，方便讨论时指着某一支说话。"},{id:"ledger",t:"细胞实验日志",en:"Cell Ledger",y:"2025",c:"研究",s:"按日记录铺板、换液和观察。同一视野、同一比例，可以顺着日期往回翻。"},{id:"cover",t:"期刊投稿页",en:"Submission Set",y:"2024",c:"出版",s:"投稿信、亮点和共同作者标注收成一套可以核对的页面，减少来回改格式。"},{id:"linear",t:"线性光源",en:"Linear Light",y:"2024",c:"影像",s:"用一根光切开胶片，记录曝光边缘如何慢慢显影，方便之后校正扫描。"},{id:"blot",t:"内参对照板",en:"Reference Plate",y:"2023",c:"实验",s:"把内参和目标条带排成可比较的板，标出批次和曝光条件。"},{id:"scan",t:"笔记扫描",en:"Note Scans",y:"2023",c:"影像",s:"手写实验笔记去畸变、拉直，变成可以检索和归档的干净扫描件。"}];
+const plates={atlas:"<svg viewBox=\"0 0 400 300\" width=\"100%\" height=\"100%\"><rect width=\"400\" height=\"300\" fill=\"#faf7f1\"/><path d=\"M40 210 C90 160 120 90 168 78 C210 120 236 150 C270 190 360 96\" fill=\"none\" stroke=\"#9c3b2e\"/><circle cx=\"168\" cy=\"78\" r=\"3\" fill=\"#9c3b2e\"/></svg>",ledger:"<svg viewBox=\"0 0 400 300\" width=\"100%\" height=\"100%\"><rect width=\"400\" height=\"300\" fill=\"#e6dfd1\"/><circle cx=\"160\" cy=\"120\" r=\"46\" fill=\"none\" stroke=\"#1c1915\"/><circle cx=\"160\" cy=\"120\" r=\"10\" fill=\"#9c3b2e\"/></svg>",cover:"<svg viewBox=\"0 0 400 300\" width=\"100%\" height=\"100%\"><rect width=\"400\" height=\"300\" fill=\"#f3efe6\"/><rect x=\"78\" y=\"78\" width=\"168\" height=\"210\" fill=\"#1c1915\"/><rect x=\"108\" y=\"48\" width=\"168\" height=\"210\" fill=\"#9c3b2e\"/><rect x=\"138\" y=\"28\" width=\"168\" height=\"210\" fill=\"#faf7f1\"/></svg>",linear:"<svg viewBox=\"0 0 400 300\" width=\"100%\" height=\"100%\"><rect width=\"400\" height=\"300\" fill=\"#1c1915\"/><rect y=\"146\" width=\"400\" height=\"2\" fill=\"#f3efe6\"/></svg>",blot:"<svg viewBox=\"0 0 400 300\" width=\"100%\" height=\"100%\"><rect width=\"400\" height=\"300\" fill=\"#faf7f1\"/><rect x=\"70\" y=\"70\" width=\"260\" height=\"160\" fill=\"#1c1915\"/><rect x=\"96\" y=\"108\" width=\"48\" height=\"8\" fill=\"#f3efe6\"/><rect x=\"160\" y=\"108\" width=\"36\" height=\"8\" fill=\"#9c3b2e\"/></svg>",scan:"<svg viewBox=\"0 0 400 300\" width=\"100%\" height=\"100%\"><rect width=\"400\" height=\"300\" fill=\"#e6dfd1\"/><rect x=\"90\" y=\"36\" width=\"180\" height=\"228\" fill=\"#faf7f1\"/><path d=\"M112 78 h120 M112 102 h96 M112 126 h132\" stroke=\"#1c1915\"/></svg>"};
+const cats=["全部","研究","出版","影像","实验"];
+const filters=document.getElementById("filters"),grid=document.getElementById("grid"),count=document.getElementById("count");
+let cur="全部";
+cats.forEach(cat=>{const b=document.createElement("button");b.textContent=cat;b.type="button";if(cat===cur)b.classList.add("on");b.onclick=()=>{cur=cat;[...filters.children].forEach(el=>el.classList.toggle("on",el.textContent===cat));render()};filters.appendChild(b)});
+function render(){const list=cur==="全部"?works:works.filter(w=>w.c===cur);count.textContent=(cur==="全部"?"全部 "+list.length+" 件":cur+" · "+list.length+" 件")+" · 悬停卡片可看简述";grid.innerHTML=list.map((w,i)=>`<li><article class="card"><div class="frame">${plates[w.id]}<div class="note">${w.s}</div></div><div class="footc"><div><p class="en">${String(i+1).padStart(2,"0")} / ${w.en}</p><h3>${w.t}</h3><p class="ms">${w.s}</p></div><p class="side">${w.c}<span style="display:block;margin-top:.25rem">${w.y}</span></p></div></article></li>`).join("")}
+render();
+document.getElementById("mail").textContent=MAIL||"未设置（在 index.html 填写 MAIL）";
+document.getElementById("form").onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);const name=String(d.get("name")||"").trim(),email=String(d.get("email")||"").trim(),msg=String(d.get("message")||"").trim();const er={};if(name.length<2)er.name="请留下称呼。";if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))er.email="邮箱格式看起来不对。";if(msg.length<10)er.message="再多写一两句。";e.target.querySelectorAll(".err").forEach(el=>el.textContent=er[el.dataset.for]||"");if(Object.keys(er).length)return;const text=msg+"\n\n— "+name+"\n"+email;if(MAIL)location.href="mailto:"+MAIL+"?subject="+encodeURIComponent("来自作品集 · "+name)+"&body="+encodeURIComponent(text);const box=document.createElement("div");box.className="sent";box.innerHTML="<p class=kicker>已备好</p><h3>"+name+"，留言已核对。</h3><p>"+msg+"</p><p class=hint>"+(MAIL?"邮件应用应已打开。":"还没有设置收件邮箱，复制下面这段，或在源码里填写 MAIL。")+"</p><p class=hint>"+text.replaceAll("\n","<br>")+"</p>";e.target.replaceWith(box)};
+const links=[...document.querySelectorAll("nav a")];
+const obs=new IntersectionObserver(es=>{const v=es.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!v)return;links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+v.target.id))},{rootMargin:"-45% 0px -45% 0px",threshold:[.2,.6]});
+["about","work","skills","contact"].forEach(id=>obs.observe(document.getElementById(id)));
+</script>
+</body></html>
