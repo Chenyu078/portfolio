@@ -1,1 +1,5 @@
-# 张晨宇 · 观\n\n个人作品集。打开 index.html，或用 GitHub Pages 查看。\n\n收件邮箱：在 index.html 里搜索 const MAIL，改成自己的地址。\n
+# Chenyu Zhang · View
+
+Personal portfolio. Open index.html, or view it on GitHub Pages.
+
+Inbox: search for const MAIL in index.html and replace it with your address.
