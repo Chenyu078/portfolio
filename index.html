@@ -15,8 +15,8 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif)}
 a{color:inherit}button{cursor:pointer;font:inherit}::selection{background:var(--red);color:var(--paper)}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
-.wrap{max-width:68rem;margin:0 auto;padding-left:max(2.5rem,env(safe-area-inset-left));padding-right:max(2.5rem,env(safe-area-inset-right))}
-@media(min-width:760px){.wrap{padding-left:max(4rem,env(safe-area-inset-left));padding-right:max(4rem,env(safe-area-inset-right))}}
+.wrap{max-width:68rem;margin:0 auto;padding-left:max(4rem,calc(2.5rem + env(safe-area-inset-left,0px)));padding-right:max(4rem,calc(2.5rem + env(safe-area-inset-right,0px)))}
+@media(min-width:760px){.wrap{padding-left:max(5.5rem,calc(4rem + env(safe-area-inset-left,0px)));padding-right:max(5.5rem,calc(4rem + env(safe-area-inset-right,0px)))}}
 header{position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(12px)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem .75rem;padding:.7rem 0;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
@@ -26,7 +26,7 @@ header{position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line);back
 nav{display:flex;flex-wrap:wrap}
 nav a{display:inline-flex;align-items:center;height:2.75rem;padding:0 .7rem;text-decoration:none;color:var(--muted)}
 nav a.on,nav a:hover{color:var(--red)}
-@media(max-width:759px){nav{width:100%;margin:0 -.4rem;justify-content:flex-start}nav a{padding:0 .55rem;height:2.5rem}}
+@media(max-width:759px){nav{width:100%;margin:0;justify-content:flex-start}nav a{padding:0 .55rem;height:2.5rem}}
 .hero{display:grid;gap:2.5rem;padding:3.5rem 0 4rem}
 .kicker{letter-spacing:.22em;text-transform:uppercase;color:var(--red);font-size:.85rem;margin:0}
 h1{font-size:clamp(3rem,8vw,5.5rem);line-height:.95;font-weight:500;margin:.6rem 0 0}
